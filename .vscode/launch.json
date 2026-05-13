@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:KuisPertamaPPL}",
+            "name": "Debug KuisPertamaPPL",
+            "target": "KuisPertamaPPL",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug KuisPertamaPPL"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:KuisPertamaPPL}",
+            "name": "Release KuisPertamaPPL",
+            "target": "KuisPertamaPPL",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release KuisPertamaPPL"
+        }
+    ]
+}
